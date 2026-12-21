@@ -164,6 +164,7 @@ Programmatic SEO, organic ranking optimization, social scheduling, and conversio
 
 | Tool | Category | Pricing | Best For | Directory Profile |
 | :--- | :--- | :--- | :--- | :--- |
+| **[Leadsets](https://www.leadsets.ai)** | B2B Contact Data / MCP Server | Freemium | B2B prospecting and contact enrichment for AI agents through a hosted MCP server and API | [Explore on NeedAITool](https://www.needaitool.com/categories/marketing-ai) |
 | **[Surfer SEO](https://surferseo.com)** | Content Optimization | Paid | NLP keyword clustering, SERP content scoring, and SEO audits | [Explore on NeedAITool](https://www.needaitool.com/categories/marketing-ai) |
 | **[Taplio](https://taplio.com)** | LinkedIn Growth | Paid | Viral post generation, scheduling, and analytics for LinkedIn creators | [Explore on NeedAITool](https://www.needaitool.com/categories/marketing-ai) |
 | **[AdCreative.ai](https://www.adcreative.ai)** | Ad Creative Synthesis | Freemium | Generating conversion-optimized banners and ad copy | [Explore on NeedAITool](https://www.needaitool.com/categories/marketing-ai) |
