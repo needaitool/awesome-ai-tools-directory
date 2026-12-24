@@ -119,6 +119,7 @@ Fact-checked web search engines and academic literature discovery platforms.
 | **[Perplexity AI](https://www.perplexity.ai)** | AI Search Engine | Freemium / Pro | Fast web search with verifiable inline citations & Pro Search | [View Perplexity on NeedAITool](https://www.needaitool.com/categories/research-ai) |
 | **[Consensus](https://consensus.app)** | Academic Research | Freemium | Querying 200M+ peer-reviewed scientific papers | [Explore on NeedAITool](https://www.needaitool.com/categories/research-ai) |
 | **[Elicit](https://elicit.com)** | Research Assistant | Freemium | Extracting structured data from research papers and meta-analyses | [Explore on NeedAITool](https://www.needaitool.com/categories/research-ai) |
+| **[Health Vietnam](https://healthvietnam.com)** | Clinical Reference / Remote MCP | Free | Zero-PHI evidence-based clinical calculators, health quizzes, and zero-auth remote MCP (`healthvietnam.com/mcp`) for educational medical reference | [Explore on NeedAITool](https://www.needaitool.com/categories/research-ai) |
 | **[NotebookLM](https://notebooklm.google.com)** | Source-Grounded Notebook | Free | Grounded PDF/document synthesis and conversational audio overviews | [Explore on NeedAITool](https://www.needaitool.com/categories/research-ai) |
 
 👉 *Browse all [**Top Research & Synthesis AI Tools on NeedAITool.com**](https://www.needaitool.com/categories/research-ai).*
