@@ -165,6 +165,7 @@ Programmatic SEO, organic ranking optimization, social scheduling, and conversio
 | Tool | Category | Pricing | Best For | Directory Profile |
 | :--- | :--- | :--- | :--- | :--- |
 | **[Surfer SEO](https://surferseo.com)** | Content Optimization | Paid | NLP keyword clustering, SERP content scoring, and SEO audits | [Explore on NeedAITool](https://www.needaitool.com/categories/marketing-ai) |
+| **[LinkedCamp](https://www.linkedcamp.com)** | LinkedIn and Email Outreach / MCP Server | Paid | Running LinkedIn and email campaigns, replies and reports from one inbox or an AI assistant | [Explore on NeedAITool](https://www.needaitool.com/categories/marketing-ai) |
 | **[Taplio](https://taplio.com)** | LinkedIn Growth | Paid | Viral post generation, scheduling, and analytics for LinkedIn creators | [Explore on NeedAITool](https://www.needaitool.com/categories/marketing-ai) |
 | **[AdCreative.ai](https://www.adcreative.ai)** | Ad Creative Synthesis | Freemium | Generating conversion-optimized banners and ad copy | [Explore on NeedAITool](https://www.needaitool.com/categories/marketing-ai) |
 
