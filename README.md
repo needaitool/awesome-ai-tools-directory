@@ -164,6 +164,7 @@ Programmatic SEO, organic ranking optimization, social scheduling, and conversio
 
 | Tool | Category | Pricing | Best For | Directory Profile |
 | :--- | :--- | :--- | :--- | :--- |
+| **[Improvado AI Agent](https://improvado.io/products/ai-agent)** | Marketing Analytics Agent | Paid | Compare campaign spend and results across connected ad channels and create charts and reports | [Explore on NeedAITool](https://www.needaitool.com/categories/marketing-ai) |
 | **[Surfer SEO](https://surferseo.com)** | Content Optimization | Paid | NLP keyword clustering, SERP content scoring, and SEO audits | [Explore on NeedAITool](https://www.needaitool.com/categories/marketing-ai) |
 | **[Taplio](https://taplio.com)** | LinkedIn Growth | Paid | Viral post generation, scheduling, and analytics for LinkedIn creators | [Explore on NeedAITool](https://www.needaitool.com/categories/marketing-ai) |
 | **[AdCreative.ai](https://www.adcreative.ai)** | Ad Creative Synthesis | Freemium | Generating conversion-optimized banners and ad copy | [Explore on NeedAITool](https://www.needaitool.com/categories/marketing-ai) |
