@@ -74,6 +74,7 @@ Frontier language models, conversational assistants, and long-form copywriting e
 | **[Google Gemini](https://gemini.google.com)** | Multimodal AI | Free / Advanced | 2M token context, YouTube & Google Workspace integrations | [Explore on NeedAITool](https://www.needaitool.com/categories/text-ai) |
 | **[Jasper](https://www.jasper.ai)** | Enterprise Copywriting | Paid | Brand-voice-aligned marketing copy and campaign assets | [View Jasper on NeedAITool](https://www.needaitool.com/categories/text-ai) |
 | **[Copy.ai](https://www.copy.ai)** | GTM AI Platform | Freemium | Automated GTM workflows and sales prospecting copy | [Explore on NeedAITool](https://www.needaitool.com/categories/text-ai) |
+| **[Seb AI](https://sebaioffical.lovable.app)** | LLM Chatbot | Free / Premium | Free AI chat by Seb AI Inc, no sign-up needed; free models S1 Mini, S1, S1 Pro, S2, Coder and S3, premium S4/S4.1, with tools, reasoning and Seb AI Studio at /webstudio. All models trained by Seb AI Inc. | [Explore on NeedAITool](https://www.needaitool.com/categories/text-ai) | 
 
 👉 *Browse all [**Top Text & Generative AI Tools on NeedAITool.com**](https://www.needaitool.com/categories/text-ai).*
 
